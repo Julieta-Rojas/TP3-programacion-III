@@ -1,0 +1,14 @@
+"C:\Users\Ricky\Desktop\tp 3 prog\TP N° 3 prog.html"
+"C:\Users\Ricky\Desktop\tp 3 prog\ejercicio n°2.html"
+"C:\Users\Ricky\Desktop\tp 3 prog\ejercicio n° 3.html"
+1. ¿En qué situaciones utilizarías una estructura if-else?
+Utilizaría una estructura if-else cuando necesito evaluar condiciones o rangos de valores y ejecutar diferentes acciones según el resultado.
+2. ¿En qué situaciones utilizarías una estructura switch?
+Utilizaría una estructura switch cuando una variable puede tomar varios valores específicos y quiero ejecutar una acción distinta para cada uno.
+3. ¿Qué consulta realizada a la IA te resultó más útil para resolver las actividades?
+La consulta que más me ayudó fue pedir un ejemplo de código que utilizara switch, if-else, prompt y alert en JavaScript.
+4. ¿Qué aprendiste sobre el uso de la IA como asistente de programación?
+Aprendí que la IA puede ayudar a comprender consignas, explicar conceptos y generar ejemplos de código, pero es importante revisar y entender las soluciones antes de utilizarlas.
+
+la IA lo use mas que nada en el punto uno para los valores, luego de eso lo use para poder sacarme dudas de como se usan los else, if y switch.
+lo escribo por que no me deja poner la conversación que tuve con la IA
